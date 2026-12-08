@@ -1,60 +1,76 @@
-# Executing SQL Queries
+---
+description: "Write and execute SQL queries in Appsmith to interact with connected databases. Bind dynamic data and invoke stored procedures."
+type: "how-to"
+---
 
-Appsmith provides an intuitive platform to connect with databases and execute SQL queries efficiently. To ensure secure and efficient data retrieval or updates, understanding how to use bindings with prepared statements is crucial.
+---
+title: Execute SQL queries
+description: Write and execute SQL queries in Appsmith to interact with connected databases. Bind dynamic data and invoke stored procedures.
+type: how-to
+---
 
-## SQL query execution
+# Execute SQL queries
 
-To execute an SQL query in Appsmith, you first need to create a new database query by choosing the correct datasource. Once you've set up your database connection, you can write and run SQL queries directly within Appsmith's editor.
+This guide shows you how to write and execute SQL queries in Appsmith.
 
-### Mustache bindings with prepared statements
+## Before you begin
 
-Mustache Bindings in SQL queries allow you to use dynamic values in your queries without having to concatenate strings, which can lead to SQL injection vulnerabilities. Prepared statements fortify the security by pre-compiling the SQL query and executing it with different parameters. This protects your queries against SQL injections.
+- You must have a connected database datasource.
+- <!-- TODO(owner): required role to create and run queries -->
 
-### How to use mustache bindings
+## Create and run a query
 
-In Appsmith, you bind data by enclosing dynamic parts of your query in double curly braces `{{ }}`. This signals to Appsmith that it should treat the enclosed content as a dynamic variable or expression. For example:
+To execute an SQL query, follow these steps:
 
-```sql
+1. Create a new database query by choosing a datasource. <!-- TODO(owner): exact UI steps and labels to create a query -->
+2. Write your SQL query in the editor.
+3. Run the query. <!-- TODO(owner): exact label for the run button -->
+
+## Bind dynamic data
+
+To bind dynamic data in your query, follow these steps:
+
+1. Enclose the dynamic parts in double curly braces `{{ }}`.
+
+   ```sql
 SELECT * FROM users WHERE id = {{ Input1.text }};
 ```
 
-In the above query, `Input1.text` is the dynamic content that will be substituted when the query is executed.
+## Turn off prepared statements
 
-### Prepared statements - On vs Off
+By default, prepared statements are turned on. If you use dynamic table names, column names, keywords (like limit or offset), where clauses, arrays with IN clauses (`= ANY` for Postgres), or mustache bindings in commented code (`--{{ Input1.text }}`), you must turn them off.
 
-By default, prepared statement bindings in Appsmith are turned on. This means that your mustache bindings will be used to create prepared statements directly. This setting sanitizes inputs to protect against SQL injection.
+To turn off prepared statements, follow these steps:
 
-However, there may be situations where you might want to turn off prepared statement bindings. For instance, when you have complex SQL queries, where you need to build dynamic where clauses at runtime. In such cases, you can turn off prepared statement binding and manually ensure that your inputs are sanitized.
+1. Open your SQL query.
+2. Click the **Settings** tab.
+3. Turn off **Use Prepared Statement**.
 
-Scenarios where prepared statements must be turned off:
+## Invoke a stored procedure
 
-1. Dynamic table or column names
-2. Dynamic keywords such as limit or offset
-3. Dynamic where clauses
-4. Dynamic array with IN clause (= ANY syntax will work for Postgres)
-5. Mustache bindings in commented code (`--{{ Input1.text }}` not supported)
+To invoke a stored procedure, follow these steps:
 
-In these scenarios, you will have to turn off prepared statements, but your queries may be subject to SQL injection. As such it's recommended to create an API instead.
-To toggle this setting:
+1. Use the `CALL` statement in your query. For example, to call a stored procedure named `get_user`:
 
-1. Open your SQL query in Appsmith.
-2. Next to the query editor, you'll find the "Settings" tab.
-3. Look for the option "Use Prepared Statement" and toggle it ON or OFF according to your needs.
-
-## Invoking stored procedures
-
-To invoke a stored procedure in Appsmith, you would use the `CALL` statement within your database query. The syntax for invoking a stored procedure may vary slightly depending on the SQL dialect of the database you are using.
-
-Here is an example of how you might call a stored procedure named `get_user` with one parameter:
-
-```sql
+   ```sql
 CALL get_user({{ Input1.text }});
 SELECT 1+1;
 ```
 
-When calling a stored procedure from Appsmith, you'll need to add an extra dummy SELECT statement to the end of your Appsmith query.
-This modification is necessary due to how Appsmith parses SQL and its return values from the database. Without the empty SELECT clause, the stored procedure is still run on the database, but its return values are not accessible from the Appsmith platform.
+2. Add an empty `SELECT` statement to the end of the query.
 
-### Conclusion
+The empty `SELECT` statement makes the return values accessible in Appsmith.
 
-Executing SQL queries in Appsmith is made safer and more efficient through the use of bindings and prepared statements. Always evaluate the need for prepared statement bindings in the context of your application’s requirements and the complexity of SQL queries. For dynamic operations such as invoking stored procedures, use proper syntax, and make sure to test your queries thoroughly to ensure they function as expected.
+## Verify
+
+<!-- TODO(owner): What you should see after executing a query -->
+
+If it does not work:
+
+- <!-- TODO(owner): Troubleshooting steps -->
+
+## Next steps
+
+- [Prepared statements](how-to-use-prepared-statements.md): how prepared statements protect against SQL injection.
+- [Parameterised queries](dynamic-queries.md): how to pass runtime parameters.
+- [Stored procedures](returning-data-from-a-stored-procedure.md): how to return data from stored procedures.
