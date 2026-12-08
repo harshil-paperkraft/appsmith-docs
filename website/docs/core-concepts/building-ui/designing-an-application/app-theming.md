@@ -1,8 +1,17 @@
-# Theme
+---
+description: "A theme in Appsmith applies global styles to your pages and widgets. You can customize the font, color scheme, border radius, and box shadow."
+type: "concept"
+---
 
-This page provides information on applying styles to your pages and widgets through global controls. This customization includes changes to font styles, color schemes, and border/shadow effects.
+---
+title: Themes
+description: A theme in Appsmith applies global styles to your pages and widgets. You can customize the font, color scheme, border radius, and box shadow.
+type: concept
+---
 
+# Themes
 
+A theme applies styles to your pages and widgets through global controls. Each app comes with a default applied theme.
 
 <div style={{ position: "relative", paddingBottom: "calc(50.52% + 41px)", height: 0, width: "100%" }}>
   <iframe
@@ -18,43 +27,31 @@ This page provides information on applying styles to your pages and widgets thro
   />
 </div>
 
+## How themes work
 
-### Theme properties
+You can modify the applied theme in two primary ways:
 
-Determines the overall look and feel of your app, and these settings offer flexibility in tailoring the theme to your preferences. Each app comes with an applied theme that serves as the default visual style. You have two primary ways to modify this applied theme:
+- **Changing the Theme**: You can switch to a different theme from the saved list of themes or choose from default themes.
+- **Customizing the Theme**: You can customize the theme based on the available options in the **Theme properties**. These options provide control over fonts, colors, borders, and shadows.
 
-**Changing the Theme:** You can switch to a different theme from the saved list of themes or choose from default themes. This quick and easy method allows you to experiment with various visual styles effortlessly.
+The **App font** property modifies fonts universally across the application. You can select a font from a list to apply it to all elements.
 
-**Customizing the Theme:** For a more tailored approach, the theme can be further customized based on the available options in the theme properties. These customization options provide granular control over aspects such as fonts, colors, borders, and shadows.
+The **Primary color** sets the main color for components like buttons. The **Background color** sets the backdrop of the page or application. You can select colors using the **Full Color Picker** when it is enabled, or input a hex code when it is not.
 
-### Font
+The **App border radius** applies rounded corners to the outer edge of widgets. The **App box shadow** adds a drop shadow effect around the widget frames.
 
-#### App font
+## Why themes work this way
 
-Allows you to modify the fonts universally across the entire application. You can select a font from the list to apply it across all elements in the app.
+<!-- TODO(owner): Design choices, constraints, history -->
 
-### Color
+## When to use themes
 
-#### Primary color
+<!-- TODO(owner): Recommendation and comparison -->
 
-Sets the main color for all components, like buttons, creating a consistent theme throughout the app.
+## What a theme is not
 
-#### Background color
+<!-- TODO(owner): Boundary -->
 
-Allows you to set the background colour of the page or application. This customization option provides control over the backdrop, allowing you to create a specific theme or align it with brand colors. 
+## Related
 
-#### Full color picker
-
-When enabled, the Full Color Picker allows you to select colors. If not enabled, you can input your desired hex code. 
-
-### Border and Shadow
-
-#### App border radius
-
-This property applies rounded corners to the outer edge of widgets, changing the overall shape across all widgets.
-
-#### App box shadow
-
-This feature adds a subtle drop shadow effect around the frame of widgets, enhancing visual depth across all widgets.
-
-
+<!-- TODO(owner): Related links -->
