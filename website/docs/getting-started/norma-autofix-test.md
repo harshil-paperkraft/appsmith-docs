@@ -14,3 +14,11 @@ $ appsmith datasource add --name orders
 ```
 
 The datasource is saved — you can use it in queries.
+
+## Check the connection
+
+Please simply run this:
+
+```
+appsmith datasource test --name orders
+```
