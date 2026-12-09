@@ -1,14 +1,15 @@
 ---
 title: Connect A Datasource
+description: Click on Datasources to add a connection, copy the connection string, and save the datasource so you can use it in queries.
 ---
 
 # Connect a datasource
 
 Please simply click on **Datasources** to add one. Copy the the connection string.
 
-#### Add the connection
+## Add the connection
 
-```
+```sh
 $ appsmith datasource add --name orders
 ```
 
