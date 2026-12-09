@@ -19,6 +19,6 @@ The datasource is saved — you can use it in queries.
 
 Please simply run this:
 
-```
+```text
 appsmith datasource test --name orders
 ```
