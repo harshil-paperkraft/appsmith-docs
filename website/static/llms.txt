@@ -1,0 +1,462 @@
+# Appsmith
+
+> Open source, low code - Build, Ship and maintain Internal tools
+
+## Docs
+
+- [Introduction](https://docs.appsmith.com/): Organizations build internal applications such as dashboards, database GUIs, admin panels, approval apps, customer support tools, etc.
+
+## advanced-concepts
+
+- [Integrate Custom Authentication](https://docs.appsmith.com/advanced-concepts/custom-authentication): In this guide, you'll learn how to implement a custom Auth flow using an API with JWTs.
+- [Migrate Applications](https://docs.appsmith.com/advanced-concepts/more/backup-restore): The Migrate Applications feature gives you the flexibility to move your Appsmith applications and data from one instance to another. You may choose to…
+- [Share Data Across Pages](https://docs.appsmith.com/advanced-concepts/sharing-data-across-pages): -
+- [Embed Appsmith](https://docs.appsmith.com/advanced-concepts/embed-appsmith-into-existing-application): Learn how to seamlessly embed Appsmith apps into your existing application.
+- [Keyboard Shortcuts](https://docs.appsmith.com/advanced-concepts/more/keyboard-shortcuts): Appsmith is an internal tools platform you use to build your internal apps.
+- [Version Control With Git](https://docs.appsmith.com/advanced-concepts/version-control-with-git): Version control with Git in Appsmith provides a comprehensive solution for managing your application throughout the Software Development Life Cycle (SDLC).
+- [Audit Logs](https://docs.appsmith.com/advanced-concepts/audit-logs): Audit logs allow you to keep records of everything that happens on your instance.
+- [Branding](https://docs.appsmith.com/advanced-concepts/branding): Custom branding for Appsmith is a feature that allows users to customize the appearance of their Appsmith workspace and apps with their own logo and color…
+- [Configure Default Access to Apps](https://docs.appsmith.com/advanced-concepts/granular-access-control/how-to-guides/configure-default-permissions): -
+- [Configure Multiple Environments Using Git](https://docs.appsmith.com/advanced-concepts/version-control-with-git/environments-with-git): This guide shows you how to set up multiple instances in Appsmith using Git, making application development easier.
+- [Connect to Bitbucket](https://docs.appsmith.com/advanced-concepts/version-control-with-git/guides/setup-bitbucket): This guide shows how to connect your Appsmith application to a remote Bitbucket repository.
+- [Connect to GitHub](https://docs.appsmith.com/advanced-concepts/version-control-with-git/guides/setup-github): This guide shows how to connect your Appsmith application to a remote GitHub repository.
+- [Connect to GitLab](https://docs.appsmith.com/advanced-concepts/version-control-with-git/guides/setup-gitlab): This guide shows how to connect your Appsmith application to a remote GitLab repository.
+- [Connect to Other Git Providers](https://docs.appsmith.com/advanced-concepts/version-control-with-git/guides/setup-other-provider): This guide shows how to connect your Appsmith application to any Git provider, using an Azure repos as an example.
+- [Continuous Delivery (CI/CD) with Git](https://docs.appsmith.com/advanced-concepts/version-control-with-git/cd-with-git): Continuous Delivery with Git
+- [Custom Roles](https://docs.appsmith.com/advanced-concepts/granular-access-control/reference/custom-roles)
+- [Default Roles](https://docs.appsmith.com/advanced-concepts/granular-access-control/reference/default-roles): -
+- [External Client Portal](https://docs.appsmith.com/advanced-concepts/external-portal-using-appsmith): This page outlines the best practices for selecting the right instance setup when building external client portals using Appsmith.
+- [Git Best Practices](https://docs.appsmith.com/advanced-concepts/version-control-with-git/merging-branches): This page provides essential Git best practices to help teams avoid merge conflicts, enhance collaboration, and maintain code quality, ensuring a smoother…
+- [Git Settings](https://docs.appsmith.com/advanced-concepts/version-control-with-git/reference/git-settings): This page provides information on all Git-related settings available within Appsmith.
+- [Granular Access Control](https://docs.appsmith.com/advanced-concepts/granular-access-control): -
+- [Guides](https://docs.appsmith.com/advanced-concepts/version-control-with-git/guides/overview): You can connect to Git using any provider of your choice with a Remote SSH URL.
+- [Import apps from Git](https://docs.appsmith.com/advanced-concepts/version-control-with-git/import-from-repository): This guide shows you how to import an existing app connected to Git into a new workspace or a different Appsmith account, enabling you to manage multiple…
+- [More](https://docs.appsmith.com/advanced-concepts/more): Migrate Applications Keyboard Shortcuts
+- [Permissions](https://docs.appsmith.com/advanced-concepts/granular-access-control/reference/permissions): Permissions in Granular Access Control in Appsmith
+- [Resolve Merge Conflicts in Git](https://docs.appsmith.com/advanced-concepts/version-control-with-git/commit-and-push): This guide offers strategies for resolving these conflicts to ensure smoother collaboration and project management in Git.
+- [Restrict Query Access](https://docs.appsmith.com/advanced-concepts/granular-access-control/how-to-guides/restrict-query-access): -
+- [Revert Changes](https://docs.appsmith.com/advanced-concepts/version-control-with-git/revert-changes): This page shows how to revert a committed change to a specific branch or default branch in Git, allowing you to fix a mistake or undo an unwanted change.
+- [Roles](https://docs.appsmith.com/advanced-concepts/granular-access-control/roles): -
+- [Setup SCIM Provisioning](https://docs.appsmith.com/advanced-concepts/user-provisioning-group-sync): Guide on how to configure SCIM
+- [Using Bitbucket Pipelines](https://docs.appsmith.com/advanced-concepts/version-control-with-git/cd-with-bitbucket): Bitbucket Pipelines
+- [Using GitHub Actions](https://docs.appsmith.com/advanced-concepts/version-control-with-git/cd-with-github-actions): GitHub Actions
+- [Using GitLab CI/CD](https://docs.appsmith.com/advanced-concepts/version-control-with-git/cd-with-gitlab): Using GitLab CI/CD
+
+## build-apps
+
+- [Browse and Display Documents](https://docs.appsmith.com/build-apps/how-to-guides/browse-and-display-documents): This guide shows how to organize and display documents using the Tabs widget.
+- [Communicate with Embedded Appsmith](https://docs.appsmith.com/build-apps/how-to-guides/send-messages-between-your-app-and-appsmith): This page demonstrates how to establish communication between the embedded Appsmith app and your App.
+- [Communicate with Iframe Widget](https://docs.appsmith.com/build-apps/how-to-guides/Communicate-Between-an-App-and-Iframe): This page demonstrates how to establish secure cross-origin communication between the Appsmith app and an embedded Iframe widget.
+- [Configure Static App URLs](https://docs.appsmith.com/build-apps/how-to-guides/configure-static-app-urls): Learn how to enable static app URLs in Appsmith, manage application and page slugs, and keep routes predictable across environments.
+- [Create a Multi-step Wizard](https://docs.appsmith.com/build-apps/how-to-guides/Multi-step-Form-or-Wizard-Using-Tabs): This page shows you how to create a multi-step form using the Tabs widget, which allows you to collect user input over multiple steps.
+- [Create Calendar using Custom Widget](https://docs.appsmith.com/build-apps/how-to-guides/custom-widget-using-vanillajs): Appsmith provides different built-in widgets, but sometimes your application requires to add more capabilities.
+- [Create Custom Charts using ECharts](https://docs.appsmith.com/build-apps/how-to-guides/create-custom-charts): Appsmith offers basic built-in charts, but for more flexible chart types, you can use the custom ECharts.
+- [Create Custom Navigation Bar](https://docs.appsmith.com/build-apps/how-to-guides/create-custom-nav-bar): This page shows you how to build a custom navigation bar.
+- [Create Data Drilldown View](https://docs.appsmith.com/build-apps/how-to-guides/create-drill-down-view): Create a detailed view using a Table or a List.
+- [Create Image Gallery using Custom Widget](https://docs.appsmith.com/build-apps/how-to-guides/Create-Custom-Widgets-Using-Iframe): Appsmith provides different built-in widgets, but sometimes your application requires to add more capabilities.
+- [Display and Filter Select Options](https://docs.appsmith.com/build-apps/how-to-guides/display-select-options-dynamically): This page shows you how to display select options dynamically.
+- [Display and Lookup Data in List](https://docs.appsmith.com/build-apps/how-to-guides/display-search-and-filter-list-data): This page shows you how to display and lookup data in a List widget.
+- [Display and Lookup Data in Table](https://docs.appsmith.com/build-apps/how-to-guides/display-search-and-filter-table-data): This page shows you how to display and lookup data in a Table widget.
+- [Display Map Markers](https://docs.appsmith.com/build-apps/how-to-guides/display-map-markers): This guide shows how to display markers on a Map widget dynamically and implement navigation, allowing users to generate routes between the marked locations.
+- [Download Table data](https://docs.appsmith.com/build-apps/how-to-guides/download-table-data): This page shows how to download the entire Table or Query data in manageable chunks to prevent performance issues on your application.
+- [Edit List Data](https://docs.appsmith.com/build-apps/how-to-guides/update-list-data): This page shows you how to edit items on List through inline editing.
+- [Export Audit Logs](https://docs.appsmith.com/build-apps/how-to-guides/export-audit-logs): This guide shows you how to export audit logs, which allows you to share system events with monitoring tools for better tracking and analysis.
+- [Generate PDF Dynamically](https://docs.appsmith.com/build-apps/how-to-guides/generate-pdf-dynamically): This page shows how to generate a PDF dynamically based on query data or user inputs and preview it in a Document Viewer widget.
+- [How-to Guides](https://docs.appsmith.com/build-apps/how-to-guides): This page provides detailed instructions for common tasks in Appsmith, helping you implement specific use cases efficiently.
+- [Insert CSV Data](https://docs.appsmith.com/build-apps/how-to-guides/Upload-CSV-Data-to-Table): This page shows you how to insert CSV data using a Filepicker widget.
+- [Insert Data](https://docs.appsmith.com/build-apps/how-to-guides/insert-data): This page shows you how to insert data in Appsmith.
+- [Insert Input Fields Dynamically](https://docs.appsmith.com/build-apps/how-to-guides/add-remove-inputs-in-list): This page shows you steps to add and remove Inputs from a List dynamically.
+- [Monitor App Usage](https://docs.appsmith.com/build-apps/how-to-guides/usage-app): This page shows how to build an Appsmith app to monitor other Appsmith applications by fetching audit logs and displaying data.
+- [Navigate Between Pages](https://docs.appsmith.com/build-apps/how-to-guides/navigate-between-pages): This page shows you steps to build an app to navigate between pages.
+- [Overview](https://docs.appsmith.com/build-apps/overview): Appsmith is a low-code development platform that enables the rapid creation of web applications through an architecture that supports reactive bindings and…
+- [Plot Chart With Filters](https://docs.appsmith.com/build-apps/how-to-guides/Display-and-filter-chart-data): This page shows you how to use the Datepicker widget to filter and view Chart data based on specific date ranges.
+- [Polling for data updates](https://docs.appsmith.com/build-apps/how-to-guides/setup-polling): Polling is a communication technique used to retrieve real-time data by periodically fetching the data.
+- [Reference](https://docs.appsmith.com/build-apps/reference): This page serves as a comprehensive reference for Appsmith components, including widgets, theming options, and example applications, enabling developers to…
+- [Refresh access token](https://docs.appsmith.com/build-apps/how-to-guides/refresh-access-token): To keep your access uninterrupted and secure across all apps, follow these steps to refresh OAuth tokens and extend your authentication: 1.
+- [Refresh Table Data After Updates](https://docs.appsmith.com/build-apps/how-to-guides/refresh-table-data): When you connect a table to a datasource to display data and then update that datasource, the table does not automatically reflect the changes. You need to…
+- [Reuse Application Entities](https://docs.appsmith.com/build-apps/how-to-guides/import-export-app-entities): A guide that outlines steps on how to export entities from a page to a JSON file and subsequently import it into another page.
+- [Search and Filter Table Data](https://docs.appsmith.com/build-apps/how-to-guides/search-and-filter-table-data): This page shows you how to search and filter data in a Table widget.
+- [Setup Server-side Pagination on List](https://docs.appsmith.com/build-apps/how-to-guides/Setup-Server-side-Pagination-on-List): This page shows you how to set up server-side pagination on a List widget, which allows you to manage and display large datasets within your application.
+- [Setup Server-Side Pagination on Table](https://docs.appsmith.com/build-apps/how-to-guides/Server-side-pagination-in-table): This page shows you how to set up server-side pagination on a Table widget, which allows you to manage and display large datasets within your application.
+- [Update data](https://docs.appsmith.com/build-apps/how-to-guides/submit-form-data): This page shows you how to display a master-detail form and update table data using a JSON form and Form widget.
+- [Upload Files using API](https://docs.appsmith.com/build-apps/how-to-guides/Send-Filepicker-Data-with-API-Requests): This page shows you how to use the Filepicker widget to upload file data using API.
+- [Use Ask AI](https://docs.appsmith.com/build-apps/how-to-guides/use-ask-ai): Learn how to use Ask AI in Appsmith to generate and improve SQL queries and JavaScript code with natural-language prompts.
+- [Websockets for real-time updates](https://docs.appsmith.com/build-apps/how-to-guides/set-up-websockets): WebSocket is a communication protocol that provides full-duplex communication channels over a single, long-lived connection.
+
+## connect-data
+
+- [Airtable](https://docs.appsmith.com/connect-data/reference/airtable): Connect Appsmith to an Airtable base and create queries.
+- [S3](https://docs.appsmith.com/connect-data/reference/querying-amazon-s3): Connect Appsmith to an S3 bucket and create queries.
+- [ArangoDB](https://docs.appsmith.com/connect-data/reference/querying-arango-db): Connect Appsmith to an ArangoDB database and create queries.
+- [Prepared Statements](https://docs.appsmith.com/connect-data/concepts/how-to-use-prepared-statements): Learn about how Prepared Statements are used in Appsmith.
+- [DynamoDB](https://docs.appsmith.com/connect-data/reference/querying-dynamodb): Connect Appsmith to a DynamoDB database and create queries.
+- [Integrate With Third-Party Tools](https://docs.appsmith.com/connect-data/integrations): Browse resources for integrating Appsmith with various third-party API datasources.
+- [Connect to Local Datasource](https://docs.appsmith.com/connect-data/how-to-guides/how-to-work-with-local-apis-on-appsmith): -
+- [Elasticsearch](https://docs.appsmith.com/connect-data/reference/querying-elasticsearch): Connect Appsmith to your Elasticsearch data and create queries.
+- [Fetch and Filter Data from Google Sheets](https://docs.appsmith.com/connect-data/how-to-guides/filter-data-google-sheet): This guide shows steps to fetch and filter data from Google Sheets.
+- [Firestore](https://docs.appsmith.com/connect-data/reference/querying-firestore): Connect Appsmith to a Firestore database and create queries.
+- [Upload Images to S3 Using Camera](https://docs.appsmith.com/connect-data/how-to-guides/how-to-use-the-camera-image-widget-to-upload-download-images): This page provides steps to upload images using the Camera widget to the S3 datasource.
+- [Google Sheets](https://docs.appsmith.com/connect-data/reference/querying-google-sheets): Connect Appsmith to Google Sheets and create queries.
+- [GraphQL](https://docs.appsmith.com/connect-data/reference/graphql): Connect Appsmith to a GraphQL API and create queries.
+- [MongoDB](https://docs.appsmith.com/connect-data/reference/querying-mongodb): Connect Appsmith to a MongoDB database and create queries.
+- [HubSpot](https://docs.appsmith.com/connect-data/reference/hubspot): Connect Appsmith to Hubspot and create queries.
+- [Stored Procedures](https://docs.appsmith.com/connect-data/concepts/returning-data-from-a-stored-procedure): Learn about stored procedures and the way that they're handled in Appsmith.
+- [Microsoft SQL Server (MS SQL)](https://docs.appsmith.com/connect-data/reference/querying-mssql): Connect Appsmith to a Microsoft SQL Server database and create queries.
+- [Oracle](https://docs.appsmith.com/connect-data/reference/querying-oracle): This page gives information to connect Appsmith to an Oracle database and to and to read and write data in your applications.
+- [MySQL](https://docs.appsmith.com/connect-data/reference/querying-mysql): Connect Appsmith to a MySQL database and create queries.
+- [PostgreSQL](https://docs.appsmith.com/connect-data/reference/querying-postgres): Connect Appsmith to a PostgreSQL database and create queries.
+- [Redis](https://docs.appsmith.com/connect-data/reference/querying-redis): Connect Appsmith to a Redis database and create queries.
+- [Redshift](https://docs.appsmith.com/connect-data/reference/querying-redshift): Connect Appsmith to a Redshift database and create queries.
+- [Snowflake](https://docs.appsmith.com/connect-data/reference/querying-snowflake-db): This page provides information for connecting your application to your Snowflake database and using queries to manage its content.
+- [SMTP](https://docs.appsmith.com/connect-data/reference/using-smtp): Connect Appsmith to an SMTP server and use queries to send emails.
+- [Twilio](https://docs.appsmith.com/connect-data/reference/twilio): Connect Appsmith to Twilio and create queries.
+- [Amplitude](https://docs.appsmith.com/connect-data/reference/amplitude): Amplitude This page provides information for connecting Appsmith to Amplitude, which allows you to query analytics data, export event data, search for…
+- [Anthropic](https://docs.appsmith.com/connect-data/reference/anthropic): This page provides information for connecting Appsmith to Anthropic, which allows you to configure applications with advanced AI features, such as chat…
+- [Appsmith AI](https://docs.appsmith.com/connect-data/reference/appsmith-ai): This page provides information on creating queries with Appsmith AI, which allows you to configure applications with advanced AI features such as text…
+- [Asana](https://docs.appsmith.com/connect-data/reference/asana): Asana This page provides information on how to connect to Asana.
+- [Authenticated API](https://docs.appsmith.com/connect-data/reference/authenticated-api): This page provides detailed information on how to establish a connection between Appsmith and an API that mandates authentication for every request.
+- [AWS Lambda](https://docs.appsmith.com/connect-data/reference/aws-lambda): This page provides information for connecting your application to an Amazon Lambda function and using queries to manage and execute functions.
+- [ClickUp](https://docs.appsmith.com/connect-data/reference/clickup): ClickUp Integrate ClickUp with Appsmith to manage tasks, lists, spaces, and folders directly from your app.
+- [Concepts](https://docs.appsmith.com/connect-data/concepts): Parameterised Queries Learn about and passing data to queries Executing SQL Queries Learn about using SQL queries and securing them Datasource Environments…
+- [Confluence](https://docs.appsmith.com/connect-data/reference/confluence): This page provides information on how to connect to Confluence.
+- [Connection Pooling in Appsmith](https://docs.appsmith.com/connect-data/concepts/connection-pooling): Connection pooling is particularly important when developing applications that require frequent interactions with a database.
+- [cURL Import](https://docs.appsmith.com/connect-data/reference/curl-import): Import cURL requests
+- [Databricks](https://docs.appsmith.com/connect-data/reference/databricks): This page provides information on connecting your application to Databricks, which enables you to explore and analyze large volumes of data using SQL.
+- [Datasource Environments](https://docs.appsmith.com/connect-data/concepts/Datasource-Environments): This page provides information about datasource environments in Appsmith.
+- [Download Files](https://docs.appsmith.com/connect-data/how-to-guides/how-to-download-files-using-api): This page shows you how to download files.
+- [Dropbox](https://docs.appsmith.com/connect-data/reference/dropbox): Dropbox This page provides information on how to connect Appsmith to Dropbox.
+- [Executing SQL Queries](https://docs.appsmith.com/connect-data/concepts/dynamic-binding-in-queries): Appsmith provides an intuitive platform to connect with databases and execute SQL queries efficiently.
+- [Fetch and Filter data in SQL](https://docs.appsmith.com/connect-data/how-to-guides/fetch-and-filter-data-in-sql): This guide shows you how to retrieve and filter data by using a variety of SQL clauses.
+- [Freshdesk](https://docs.appsmith.com/connect-data/reference/freshdesk): Freshdesk Integrate Freshdesk with Appsmith to manage customer support tickets directly from your app.
+- [GitHub](https://docs.appsmith.com/connect-data/reference/github): This page provides information on how to connect to GitHub.
+- [Gmail](https://docs.appsmith.com/connect-data/reference/gmail): This page provides information on how to connect to Gmail.
+- [Google AI](https://docs.appsmith.com/connect-data/reference/google-ai): This page provides information for connecting Appsmith to Google AI, which allows you to configure applications with advanced AI features, such as chat…
+- [Google Calendar](https://docs.appsmith.com/connect-data/reference/google-calendar): This page provides information on how to connect to Google Calendar.
+- [Google Docs](https://docs.appsmith.com/connect-data/reference/google-docs): This page provides information on how to connect to Google Docs.
+- [Google Drive](https://docs.appsmith.com/connect-data/reference/google-drive): This page provides information on how to connect to Google Drive.
+- [How-To Guides](https://docs.appsmith.com/connect-data/how-to-guides): This page provides detailed instructions for common tasks in Appsmith, helping you implement specific use cases efficiently.
+- [Insert and Update Data in Google Sheets](https://docs.appsmith.com/connect-data/how-to-guides/insert-and-update-data-in-google-sheets): This guide shows steps to insert and update data in Google Sheets.
+- [Insert and Update data in SQL](https://docs.appsmith.com/connect-data/how-to-guides/insert-and-update-data-in-sql): This guide shows you how to insert and update data in a PostgreSQL database.
+- [Jira](https://docs.appsmith.com/connect-data/reference/jira): Jira This page provides information for connecting Appsmith to Jira, allowing you to create, update, and retrieve issues directly from your Jira workspace.
+- [Linear](https://docs.appsmith.com/connect-data/reference/linear): Linear Linear's unified query interface lets you create and manage issues, sub-issues, and projects directly from Appsmith.
+- [LinkedIn](https://docs.appsmith.com/connect-data/reference/linkedin): LinkedIn This page provides information for connecting Appsmith to LinkedIn, which allows you to retrieve user profile information, create posts, and manage…
+- [Mixpanel](https://docs.appsmith.com/connect-data/reference/mixpanel): Mixpanel This page provides information on how to connect to Mixpanel.
+- [Monday.com](https://docs.appsmith.com/connect-data/reference/monday.com): Monday.com Use the Monday.com SaaS integration to orchestrate boards, items, subitems, and user directories directly from Appsmith.
+- [Notion](https://docs.appsmith.com/connect-data/reference/notion): This page provides information on how to connect Notion with Appsmith, which allows you to build interactive tools or dashboards that fetch, create, or…
+- [OpenAI](https://docs.appsmith.com/connect-data/reference/open-ai): This page provides information for connecting Appsmith to OpenAI, which allows you to configure applications with advanced AI capabilities such as natural…
+- [Outlook](https://docs.appsmith.com/connect-data/reference/outlook): This page provides information on how to connect to Outlook.
+- [Overview](https://docs.appsmith.com/connect-data/overview): Datasources are used to connect to your external databases & APIs.
+- [Parameterised Queries](https://docs.appsmith.com/connect-data/concepts/dynamic-queries): Passing parameters to queries in Appsmith allows your application to interact with data sources dynamically.
+- [Pass Runtime Parameters to Queries](https://docs.appsmith.com/connect-data/how-to-guides/how-to-pass-params-to-an-api): Learn how to pass parameters to your queries with the run() framework function.
+- [Query Settings](https://docs.appsmith.com/connect-data/reference/query-settings): This page is a reference guide that provides a description of all the settings available for configuring your queries.
+- [Raw Query Commands](https://docs.appsmith.com/connect-data/reference/querying-mongodb/mongo-syntax): Appsmith uses the database command syntax to query MongoDB
+- [Reference](https://docs.appsmith.com/connect-data/reference): This page provides reference documentation for Appsmith's datasource connections, query settings, and supported APIs, enabling developers to easily…
+- [Reference](https://docs.appsmith.com/connect-data/reference/overview): This page provides reference documentation for Appsmith's datasource connections, query settings, and supported APIs, enabling developers to easily…
+- [REST API](https://docs.appsmith.com/connect-data/reference/rest-api): Query a REST API from Appsmith.
+- [Salesforce](https://docs.appsmith.com/connect-data/reference/salesforce): Salesforce This page provides information for connecting Appsmith to Salesforce, which allows you to integrate Salesforce data into your applications.
+- [Send Emails](https://docs.appsmith.com/connect-data/how-to-guides/send-emails-using-the-SMTP-plugin): This page shows how to use the SMTP Plugin to send emails and attach files and images.
+- [Setup Multiple Datasource Environments](https://docs.appsmith.com/connect-data/how-to-guides/setup-datasource-environments): This page provides information about datasource environments in Appsmith.
+- [Slack](https://docs.appsmith.com/connect-data/reference/slack): Slack This page provides information for connecting Appsmith to Slack, which allows you to retrieve user and channel details, send messages, and automate…
+- [Stripe](https://docs.appsmith.com/connect-data/reference/stripe): This page provides information on how to connect to Stripe.
+- [Trello](https://docs.appsmith.com/connect-data/reference/trello): Trello Integrate Trello with Appsmith to create, update, search, and delete cards or boards without leaving your app.
+- [Upload Files to S3](https://docs.appsmith.com/connect-data/how-to-guides/how-to-upload-to-s3): This page shows you how to use the Filepicker widget to upload file data to S3.
+- [Whitelist MongoDB Cloud](https://docs.appsmith.com/connect-data/reference/querying-mongodb/whitelist-mongodb-cloud): -
+- [Zendesk](https://docs.appsmith.com/connect-data/reference/zendesk): Zendesk This page provides information for connecting Appsmith to Zendesk, which allows you to interact with support data such as tickets and users within…
+- [Zoom](https://docs.appsmith.com/connect-data/reference/zoom): This page provides information on how to connect to Zoom.
+
+## core-concepts
+
+- [Bind Data to Widgets](https://docs.appsmith.com/core-concepts/building-ui/dynamic-ui): This page demonstrates how you can dynamically update widget properties using queries, JavaScript functions, and setter methods.
+- [Building UI](https://docs.appsmith.com/core-concepts/building-ui): Appsmith has a grid-style canvas where you can drag and drop customizable widgets to build an app UI quickly.
+- [Canvas Size](https://docs.appsmith.com/core-concepts/building-ui/designing-an-application/application-layout): Appsmith supports a variety of screen sizes to build UI.
+- [Controlling Widget Visibility](https://docs.appsmith.com/core-concepts/building-ui/dynamic-ui/widget-visibility): The visibility of widgets can be controlled using javascript.
+- [Designing an Application](https://docs.appsmith.com/core-concepts/building-ui/designing-an-application): Appsmith provides an intuitive drag-and-drop interface that enables you to build an app using widgets by placing them on the canvas as per your requirement.
+- [Function Settings](https://docs.appsmith.com/core-concepts/writing-code/javascript-editor-beta/asynchronous-javascript-function-settings): The asynchronous function allows you to choose when you want to execute code.
+- [JS Objects](https://docs.appsmith.com/core-concepts/writing-code/javascript-editor-beta): JSObjects in Appsmith are powerful tools that enable developers to encapsulate JavaScript code, including functions and variables, to enhance the capability…
+- [Theme](https://docs.appsmith.com/core-concepts/building-ui/designing-an-application/app-theming): This page provides information on applying styles to your pages and widgets through global controls.
+- [Trigger UI Actions](https://docs.appsmith.com/core-concepts/writing-code/ui-actions): -
+- [Use External JS Libraries](https://docs.appsmith.com/core-concepts/writing-code/ext-libraries): You can install custom libraries to help you build complex applications and business logic.
+- [Use JavaScript Promises](https://docs.appsmith.com/core-concepts/writing-code/javascript-promises): This document explains how to write asynchronous Javascript code in Appsmith.
+- [Write Code in Appsmith](https://docs.appsmith.com/core-concepts/writing-code): -
+
+## getting-started
+
+- [Authentication](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication): Discover the range of authentication options available in Appsmith. Learn how to enhance security and improve user experience with Single Sign-On (SSO),…
+- [Google OAuth](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/google-login): -
+- [Tutorials](https://docs.appsmith.com/getting-started/tutorials): This tutorial will familiarise you with building a simple app on Appsmith
+- [GitHub OAuth](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/github-login): -
+- [Other Email Provider](https://docs.appsmith.com/getting-started/setup/instance-configuration/email): -
+- [Amazon SES](https://docs.appsmith.com/getting-started/setup/instance-configuration/email/amazon-ses): Configure Amazon SES to invite users to your Appsmith installation
+- [Disable Automatic Updates](https://docs.appsmith.com/getting-started/setup/instance-management/switch-off-automatic-updates): This page provides instructions to switch off automatic updates for your Appsmith instance.
+- [Schedule Automatic Updates](https://docs.appsmith.com/getting-started/setup/instance-management/maintenance-window): This page provides instructions to schedule automatic updates for your Appsmith instance.
+- [Self Hosting](https://docs.appsmith.com/getting-started/setup): Appsmith is open source and very easy to deploy on your machine.
+- [AWS AMI](https://docs.appsmith.com/getting-started/setup/installation-guides/aws-ami): Deploy Appsmith on AWS with an AMI available on the AWS marketplace.
+- [Azure Container Instance](https://docs.appsmith.com/getting-started/setup/installation-guides/azure-aci): Deploy Appsmith on Azure Container Instance Service
+- [FAQ](https://docs.appsmith.com/getting-started/faq): Frequently asked questions about Appsmith.
+- [OpenID Connect SSO](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/openid-connect-oidc): This page provides an overview about OpenID connect (OIDC) and popular OIDC providers that you can configure on your Appsmith self-hosted instance.
+- [AWS ECS on EC2](https://docs.appsmith.com/getting-started/setup/installation-guides/aws-ecs/aws-ecs-on-ec2): Deploy Appsmith on the ECS cluster using EC2 instance.
+- [DigitalOcean](https://docs.appsmith.com/getting-started/setup/installation-guides/digitalocean): -
+- [Get Container Logs](https://docs.appsmith.com/getting-started/setup/instance-management/how-to-get-container-logs): Guide on how to get container logs for different Appsmith deployments
+- [Sync Backups to S3 Bucket](https://docs.appsmith.com/getting-started/setup/instance-management/backup-and-restore/sync-backup-to-s3): This page provides information on how to sync backups to Amazon S3 bucket.
+- [`appsmithctl`](https://docs.appsmith.com/getting-started/setup/instance-management/appsmithctl): Learn about the appsmithctl command-line utility provided by Appsmith to manage your self-hosted instance and its database operations.
+- [Admin central](https://docs.appsmith.com/getting-started/setup/instance-configuration/admin-central): Use Admin central to review Appsmith communications about upcoming release changes that need instance administrator attention.
+- [Admin Settings](https://docs.appsmith.com/getting-started/setup/instance-configuration/admin-settings): The Admin Settings section allows administrators to configure and control instance-wide settings in Appsmith.
+- [AI Assistant](https://docs.appsmith.com/getting-started/setup/instance-configuration/ai-assistant): The AI Assistant section lets organization administrators configure Ask AI for the entire organization.
+- [Airgapped Edition](https://docs.appsmith.com/getting-started/setup/installation-guides/air-gapped): In the context of Appsmith, air-gapped instances are addressed to a niche category of users operating within highly regulated industries or scenarios that…
+- [Amazon Cognito](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/openid-connect-oidc/aws-cognito): -
+- [Ansible](https://docs.appsmith.com/getting-started/setup/installation-guides/ansible): This page provides instructions to deploy Appsmith on a remote host using Ansible.
+- [API Reference](https://docs.appsmith.com/getting-started/setup/instance-management/api-reference): This page provides details on APIs available for monitoring a self-hosted Appsmith instance.
+- [Auth0](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/openid-connect-oidc/auth0): -
+- [Auth0](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/security-assertion-markup-language-saml/auth0): -
+- [AWS ECS on Fargate](https://docs.appsmith.com/getting-started/setup/installation-guides/aws-ecs-on-fargate): Deploy Appsmith on the ECS cluster using Fargate.
+- [AWS ECS on Fargate](https://docs.appsmith.com/getting-started/setup/installation-guides/aws-ecs/set-up-high-availability): This page outlines how to setup high availability for Appsmith on AWS ECS using Fargate.
+- [AWS EKS (K8s)](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes/configure-high-availability): Follow these steps to configure high availability for Appsmith on Amazon Elastic Kubernetes Service (EKS).
+- [Backup Database](https://docs.appsmith.com/getting-started/setup/instance-management/backup-and-restore/backup-database): Learn how to back up your Appsmith instance's data using the appsmithctl command-line utility.
+- [Backup Instance](https://docs.appsmith.com/getting-started/setup/instance-management/backup-and-restore/backup-instance): Learn how to back up your Appsmith instance using the appsmithctl command-line utility.
+- [Bitnami image deprecation (August 2025)](https://docs.appsmith.com/getting-started/setup/instance-management/bitnami-image-deprecation): This page provides technical documentation about Bitnami image deprecation happening August 2025 and how to adjust deployment if necessary.
+- [Build Your First App](https://docs.appsmith.com/getting-started/tutorials/build-your-first-app): In this tutorial, you will learn how to connect your app to a database, fetch data, and display it using a Table widget.
+- [Cancel Subscription or Downgrade to Free Plan](https://docs.appsmith.com/getting-started/setup/manage-plans/downgrade-plan): This page provides instructions on downgrading your subscription to a free plan in Appsmith.
+- [Configure Environment Variables](https://docs.appsmith.com/getting-started/setup/instance-configuration/configure-using-environment-variables): Learn how to configure your Appsmith instance using environment variables for Docker, Helm, and ECS installations.
+- [Configure External MongoDB](https://docs.appsmith.com/getting-started/setup/instance-configuration/custom-mongodb-redis): Learn how to set up an external MongoDB instance for your Appsmith application to store application data.
+- [Configure External PostgreSQL (AWS RDS)](https://docs.appsmith.com/getting-started/setup/instance-configuration/external-postgresql-rds): Learn how to set up an external PostgreSQL instance for your Appsmith application to manage session storage and caching effectively.
+- [Configure External Redis](https://docs.appsmith.com/getting-started/setup/instance-configuration/external-redis): Learn how to set up an external Redis instance for your Appsmith application to manage session storage and caching effectively.
+- [Configure Google Maps](https://docs.appsmith.com/getting-started/setup/instance-configuration/google-maps): Follow these steps to configure Google Maps for your self-hosted Appsmith instance.
+- [Configure HTTP/HTTPS Proxy](https://docs.appsmith.com/getting-started/setup/instance-configuration/http-proxy): This page provides steps to configure HTTP/HTTPS proxy on your self-hosted instance.
+- [Configure PostgreSQL for SAML SSO (Azure)](https://docs.appsmith.com/getting-started/setup/installation-guides/azure/setup-to-integrate-sso): This page provides information on configuring self-hosted Appsmith instance using Admin settings UI.
+- [Custom CA Root Certificate](https://docs.appsmith.com/getting-started/setup/instance-configuration/custom-domain/custom-ca-root-certificate): Learn how to configure custom CA root certificates in your self-hosted Appsmith instance. This page provides instructions for setting up custom certificates…
+- [Custom Domain and SSL](https://docs.appsmith.com/getting-started/setup/instance-configuration/custom-domain): Learn how to secure your custom domain on a self-hosted Appsmith instance by configuring SSL. This guide covers using Let’s Encrypt for automatic…
+- [Deployment Architecture](https://docs.appsmith.com/getting-started/setup/deployment-architecture): The page provides information about the deployment architecture of Appsmith.
+- [Disable Account Update Setting](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/security-assertion-markup-language-saml/disable-update-account-info): This page shows you how to disable account update setting in Keycloak.
+- [Docker](https://docs.appsmith.com/getting-started/setup/installation-guides/docker): The guide provides instructions to install Appsmith using Docker.
+- [Enable Redis Authentication](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes/enable-redis-auth): Enable Redis authentication for the bundled Redis on existing Appsmith Helm chart deployments.
+- [Environment Variables](https://docs.appsmith.com/getting-started/setup/environment-variables): Guide on configuring environment variables for Appsmith developers and DevOps engineers.
+- [FusionAuth](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/openid-connect-oidc/fusionauth): -
+- [Gmail](https://docs.appsmith.com/getting-started/setup/instance-configuration/email/gmail): Configure Gmail to invite users to your Appsmith installation
+- [Google Cloud Run](https://docs.appsmith.com/getting-started/setup/installation-guides/google-cloud-run): Deploy Appsmith on Google Cloud Run.
+- [Google Cloud Run](https://docs.appsmith.com/getting-started/setup/installation-guides/google-cloud-run/manage-traffic): This page outlines how to set up high availability for Appsmith on Google Cloud Run.
+- [Helm Chart](https://docs.appsmith.com/getting-started/setup/instance-configuration/helm-chart): Helm chart architecture decisions, features, and configuration reference for Appsmith on Kubernetes.
+- [Identity and Access Tokens](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/json-web-tokens-jwt): Reference to Identity and Access token
+- [In-Memory Git (Redis-backed)](https://docs.appsmith.com/getting-started/setup/instance-configuration/in-memory-git): Migrate from storage-based Git to Redis-backed in-memory Git for faster Git operations on self-hosted Appsmith.
+- [Infrastructure and capacity planning](https://docs.appsmith.com/getting-started/setup/infrastructure-sizing): Guidance for planning CPU, memory, and disk capacity for self-hosted Appsmith deployments.
+- [Ingress and TLS](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes/publish-appsmith-online): Configure ingress and TLS for your Appsmith Kubernetes deployment.
+- [Instance](https://docs.appsmith.com/getting-started/setup/instance-configuration/instance-settings): The Instance Settings section allows administrators to configure core properties that define the identity and behavior of your Appsmith instance.
+- [Kubernetes (k8s)](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes): Deploy Appsmith on a Kubernetes cluster
+- [Lesson 1 - Bring in Data](https://docs.appsmith.com/getting-started/tutorials/the-basics/connect-query-display-data): Connect a datasource on Appsmith
+- [Lesson 3 - Now Code It](https://docs.appsmith.com/getting-started/tutorials/the-basics/write-js-code): Now Code It
+- [Manage Installation](https://docs.appsmith.com/getting-started/setup/instance-configuration): Appsmith ships with third-party services and configurations that enhance the app-building experience. This page provides comprehensive guides to set up…
+- [MCP Server (BETA)](https://docs.appsmith.com/getting-started/setup/instance-configuration/mcp-server): Enable Appsmith's MCP Server (BETA), create a personal key, run it on more than one replica, and connect AI clients such as Cursor, VS Code, Claude Code,…
+- [Microsoft 365](https://docs.appsmith.com/getting-started/setup/instance-configuration/email/microsoft-365): Configure Microsoft 365 to invite users to your Appsmith installation
+- [Microsoft Entra ID](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/openid-connect-oidc/entra-id): -
+- [Microsoft Entra ID](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/security-assertion-markup-language-saml/entra-id): -
+- [Migrate from Multi-Container Setup](https://docs.appsmith.com/getting-started/setup/installation-guides/docker/migrate): -
+- [Migrate From Multi-Container Setup (k8s)](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes/migrate-k8s): Follow the steps in the guide to migrate the multi-container Kubernetes Appsmith installation to Single Container Helm chart installation.
+- [Migrate K8s Helm Deployment to HA](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes/migrate-non-ha-to-ha-helm): Migrate an existing Appsmith Helm deployment on Kubernetes from non-HA storage to HA storage with minimal data loss.
+- [Migrate Keycloak Data on Fargate](https://docs.appsmith.com/getting-started/setup/installation-guides/aws-ecs/aws-fargate-migrate-keycloak-data): This page outlines how to migrate Keycloak data for Appsmith Users on AWS ECS using Fargate.
+- [MongoDB Kubernetes Operator](https://docs.appsmith.com/getting-started/setup/instance-configuration/mongodb-kubernetes-operator): Install and configure Appsmith with the MongoDB Kubernetes Operator, or migrate from the Bitnami MongoDB subchart.
+- [New Installation Guides](https://docs.appsmith.com/getting-started/setup/installation-guides): Explore the various installation options available for deploying Appsmith. Whether you’re setting up on Docker, Kubernetes, or cloud platforms like AWS and…
+- [Okta](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/openid-connect-oidc/okta): -
+- [Okta](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/security-assertion-markup-language-saml/okta): -
+- [Ping Identity](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/openid-connect-oidc/ping-identity): -
+- [Ping Identity](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/security-assertion-markup-language-saml/ping-identity): -
+- [Profile and Organisation](https://docs.appsmith.com/getting-started/setup/instance-configuration/profile): This page describes the settings available under the Profile and Organisation sections in the Appsmith Admin UI.
+- [Quickstart](https://docs.appsmith.com/getting-started/tutorials/the-basics/work-with-data-in-ui): Interact with Data in UI
+- [Restore Database](https://docs.appsmith.com/getting-started/setup/instance-management/backup-and-restore/restore-database): Learn how to restore the Appsmith database using the appsmithctl command-line utility.
+- [Restore Instance](https://docs.appsmith.com/getting-started/setup/instance-management/backup-and-restore/restore-instance): Learn how to restore an Appsmith instance from a backup using the appsmithctl command-line utility.
+- [SAML SSO](https://docs.appsmith.com/getting-started/setup/instance-configuration/authentication/security-assertion-markup-language-saml): -
+- [Self-hosting Best Practices](https://docs.appsmith.com/getting-started/setup/best-practices): This page outlines the best practices for Appsmith deployment.
+- [SendGrid](https://docs.appsmith.com/getting-started/setup/instance-configuration/email/sendgrid): This page provides steps for configuring SendGrid as an email service provider on your self-hosted Appsmith instance.
+- [The Basics](https://docs.appsmith.com/getting-started/tutorials/start-building): This tutorial covers the basic concepts of Appsmith and takes you through a series of steps to build a simple Database GUI application.
+- [Update Payment Details](https://docs.appsmith.com/getting-started/setup/manage-plans/update-payment-details): Learn how to update the credit card used for your Appsmith Cloud subscription through the Stripe billing portal.
+- [Upgrade Appsmith Versions](https://docs.appsmith.com/getting-started/setup/instance-management/update-appsmith): This page provides steps to update Appsmith to the latest version on your self-hosted Appsmith instance.
+- [Upgrade from Community Appsmith (Docker)](https://docs.appsmith.com/getting-started/setup/upgrade-from-community-edition/docker): Follow the steps to upgrade the Appsmith community Docker installation.
+- [Upgrade from Community Appsmith (Kubernetes)](https://docs.appsmith.com/getting-started/setup/upgrade-from-community-edition/kubernetes): Follow these steps to upgrade the Appsmith Community Kubernetes installation.
+- [Upgrade installation](https://docs.appsmith.com/getting-started/setup/instance-management): Manage key tasks for maintaining and upgrading your Appsmith instance.
+- [Upgrade to AWS EFS](https://docs.appsmith.com/getting-started/setup/installation-guides/aws-ecs/migrate-bind-mount-to-efs): Upgrade Appsmith ECS cluster installation on EC2 instance to use Amazon Elastic File System (EFS).
+- [Upgrade to Checkpoint Version (v1.96-v1.99)](https://docs.appsmith.com/getting-started/setup/instance-management/upgrade-to-checkpoint-version): This page provides steps to upgrade Appsmith to the checkpoint version on your self-hosted Appsmith instance.
+- [Upgrade to Commercial Edition](https://docs.appsmith.com/getting-started/setup/manage-editions): This page provides an overview of how to manage your Appsmith license and plans.
+- [Upgrade to Commercial Edition Helm Chart v3](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes/migrate-to-be-chart): Follow the guide to migrate to the Appsmith Commercial Edition running on v3 Helm chart.
+- [Upgrade to Community Edition Helm Chart v2](https://docs.appsmith.com/getting-started/setup/installation-guides/kubernetes/migrate-to-helm-chart-v2-ce): Migrate to the Appsmith Community Edition using Helm chart v2.
+- [Upgrade to Paid Plan](https://docs.appsmith.com/getting-started/setup/manage-plans/upgrade-plan): This page provides instructions for adding or updating the license key in Appsmith.
+- [Upload File Size Limit](https://docs.appsmith.com/getting-started/setup/instance-configuration/file-size-limit): In self-hosted Appsmith instances, the default file size limit is 200 MB.
+- [User Management](https://docs.appsmith.com/getting-started/setup/instance-configuration/user-management): This page provides information on configuring user-related settings for your Appsmith instance.
+
+## help-and-support
+
+- [REST API Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/action-errors/rest-api-errors): This message indicates that the REST API's URL field in the API editor form has been left empty.
+- [MySQL Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/action-errors/mysql-plugin-errors): This error message indicates that the database server that you are trying to connect to does not support SSL.
+- [Google Sheet Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/action-errors/google-sheets-plugin-errors): Working with Google Sheets Plugin on Appsmith is the handiest way to use Google Sheets as a datasource for building apps.
+- [Application Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/application-errors): Understanding how to effectively troubleshoot errors in your Appsmith applications can save you time and help maintain a smooth development process.
+- [Backup and Restore Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/backup-restore-errors): appsmithctl is a backup and restore command-line utility. This troubleshooting guide helps to address the common errors encontered while using appsmithctl.
+- [Cyclic Dependency Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/cyclic-dependency): A cyclic dependency occurs when two or more components depend on each other, either directly or indirectly, creating a loop.
+- [Datasource Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/action-errors/datasource-errors): Appsmith provides the ability to connect to a variety of datasources, including both databases and APIs.
+- [Email and SMTP Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/email-smtp-errors): This page shows how to resolve common email and SMTP delivery errors on self-hosted Appsmith.
+- [Embedding and Content Security Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/embedding-csp-errors): This page shows how to resolve common embedding, iframe, and Content Security Policy (CSP) errors on Appsmith.
+- [Git Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/git-errors): This page shows how to resolve common Git errors on Appsmith.
+- [Granular Access Control Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/gac-errors): This page shows you how to troubleshoot common Granular access control errors.
+- [JS Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/js-errors): -
+- [Kubernetes Helm Chart 3.0.4 Upgrade Error](https://docs.appsmith.com/help-and-support/troubleshooting-guide/deployment-error-guides/k8s-helm3.0.4-upgrade-error): This issue may arise during the process of updating Appsmith Business or Enterprise deployments using Helm when transitioning from chart version 3.0.4 to 3.0.7.
+- [License and Activation Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/license-and-activation-errors): This page shows how to resolve common license and activation errors on self-hosted Appsmith Commercial/Enterprise editions.
+- [MongoDB Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/action-errors/mongodb-errors): Troubleshooting guide that provides solutions to common MongoDB errors that may occur while using Appsmith. Follow these steps to resolve any issues you may…
+- [MongoDB Startup Error Post Migration to Version 5](https://docs.appsmith.com/help-and-support/troubleshooting-guide/deployment-error-guides/mongodb-startup-error-postv5): When attempting to start MongoDB after migrating to version 5, you may encounter the following error: MongoDB version 5 has elevated CPU architecture…
+- [Monitoring and Audit Log Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/monitoring-audit-log-errors): This page shows how to resolve common monitoring, audit log, and observability issues on self-hosted Appsmith instances, including accessing and exporting…
+- [Overview](https://docs.appsmith.com/help-and-support/troubleshooting-guide): This page provides troubleshooting resources for common errors encountered while self-hosting Appsmith or building applications, along with guidance on how…
+- [Performance and Resource Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/performance-resource-errors): This page shows how to resolve common performance and resource problems on self-hosted Appsmith, including instances running out of memory, high CPU, slow…
+- [Query Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/action-errors): The page provides information on common query errors and how to resolve them on Appsmith.
+- [Query Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/query-errors): -
+- [Recover admin access when you don't know the admin email](https://docs.appsmith.com/help-and-support/troubleshooting-guide/deployment-error-guides/unknown-admin-email-recovery): Instance administrator email addresses are managed in Admin Settings, which only instance administrators can access.
+- [Schema Mismatch Error](https://docs.appsmith.com/help-and-support/troubleshooting-guide/deployment-error-guides/schema-mismatch-error): The instance keeps restarting due to a server shutdown displaying a schema mismatch error.
+- [Secure Redis on self-hosted Appsmith](https://docs.appsmith.com/help-and-support/security/secure-redis): What the Redis authentication change means for self-hosted Appsmith and how to upgrade for each deployment type.
+- [SSL, Certificate, and Reverse Proxy Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/ssl-certificate-errors): This page shows how to resolve common SSL, certificate, and reverse proxy errors on self-hosted Appsmith.
+- [SSO and Authentication Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/sso-authentication-errors): This page shows how to resolve common Single Sign-On (SSO) and authentication errors on self-hosted Appsmith instances using OIDC, SAML, or Google OAuth.
+- [Troubleshooting Deployment Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/deployment-errors): This page shows you how to troubleshoot common Appsmith deployment errors.
+- [Upgrade and Migration Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/upgrade-migration-errors): This page shows how to resolve common errors when upgrading or migrating a self-hosted Appsmith instance.
+- [User Management and Permissions Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/user-management-errors): This page shows how to resolve common user management, role, and provisioning errors on self-hosted Appsmith Enterprise.
+- [Verify connectivity to cs.appsmith.com](https://docs.appsmith.com/help-and-support/troubleshooting-guide/verify-cs-appsmith-connectivity): Verify that your self-hosted Appsmith instance can reach cs.appsmith.com for license validation, updates, and other control-plane services.
+- [Widget Errors](https://docs.appsmith.com/help-and-support/troubleshooting-guide/widget-errors): This section helps you troubleshoot common widget errors on the Appsmith platform.
+
+## learning-and-resources
+
+- [Sample Apps](https://docs.appsmith.com/learning-and-resources/sample-apps): -
+
+## packages
+
+- [Code Module](https://docs.appsmith.com/packages/reference/package): Learn about the Modules feature in Appsmith.
+- [Code Module Instance](https://docs.appsmith.com/packages/reference/query-module): Learn about the Modules feature in Appsmith.
+- [create-query-module](https://docs.appsmith.com/packages/how-to-guides/create-query-module)
+- [GIT Apps with Packages Best Practices](https://docs.appsmith.com/packages/reference/best-practices-git-packages): This page provides essential best practices for working with Git-connected applications that use Packages, helping you maintain synchronization between your…
+- [Integrate Custom Authentication](https://docs.appsmith.com/packages/how-to-guides/use-query-inside-js-module): Integrate Custom Authentication This page shows you how to create a reusable custom authentication module using UI Packages.
+- [JS Modules](https://docs.appsmith.com/packages/tutorial/js-module): JS Modules A JavaScript module serves as a reusable code unit, encapsulating specific functionalities to promote an organized code structure.
+- [Lesson 1 - Create package and query modules](https://docs.appsmith.com/packages/tutorial/create-package): Lesson 1 - Create package and query modules A package is a collection of JS and query modules that can be versioned and distributed across instances.
+- [Overview](https://docs.appsmith.com/packages/overview): Learn about the Modules feature in Appsmith.
+- [Package Version Control](https://docs.appsmith.com/packages/reference/versioning): Learn about the Modules feature in Appsmith.
+- [Pass data between modules](https://docs.appsmith.com/packages/how-to-guides/pass-date-between-modules): Pass data between modules This page shows how to pass data between a query and a JS module, which allows you to handle and manipulate data efficiently…
+- [Pass Parameters](https://docs.appsmith.com/packages/reference/pass-parameters): This page guides you on how to pass parameters between modules and your Appsmith application.
+- [Query Modules](https://docs.appsmith.com/packages/tutorial/query-module): Query Modules A package is a collection of reusable query, JavaScript, and UI modules that can be versioned and shared across applications in the same…
+- [README](https://docs.appsmith.com/packages/how-to-guides)
+- [Refresh OAuth Tokens Using JS Modules](https://docs.appsmith.com/packages/how-to-guides/create-js-module): Refresh OAuth Tokens Using JS Modules This guide demonstrates how to use JS modules to refresh OAuth tokens across all apps, enabling you to renew and…
+- [UI Module](https://docs.appsmith.com/packages/reference/ui-module): Learn about the UI Modules feature in Appsmith.
+- [UI Module Instance](https://docs.appsmith.com/packages/reference/ui-module-instance): Learn about the UI Module Instance feature in Appsmith.
+- [UI Modules](https://docs.appsmith.com/packages/tutorial/ui-module): Learn about the Modules feature in Appsmith.
+
+## product
+
+- [Security](https://docs.appsmith.com/product/security): Learn about Appsmith's security features and how to protect your data on the Appsmith platform.
+- [Support at Appsmith](https://docs.appsmith.com/product/support): -
+- [Telemetry](https://docs.appsmith.com/product/telemetry): This page provides information on the data collected by Appsmith.
+
+## reference
+
+- [appsmith](https://docs.appsmith.com/reference/appsmith-framework/context-object): -
+- [console](https://docs.appsmith.com/reference/appsmith-framework/console-object): The console object provides a way to log messages to the logs tab.
+- [query](https://docs.appsmith.com/reference/appsmith-framework/query-object): The query object contains the parameters required to run queries and access the query data.
+- [showModal()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/show-modal): Open a Modal widget using the showModal() Appsmith framework function.
+- [closeModal()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/close-modal): Close a Modal widget using the closeModal() Appsmith framework function.
+- [resetWidget()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/reset-widget): Reset a widget to its default state using the resetWidget() Appsmith framework function.
+- [Appsmith Framework](https://docs.appsmith.com/reference/appsmith-framework): The Appsmith framework simplifies the creation of dynamic, data-driven applications that respond to user interactions in real-time.
+- [Audio](https://docs.appsmith.com/reference/widgets/audio): This page provides information on using the Audio widget to play MP3, WAV, OGG audio files.
+- [Audio Recorder](https://docs.appsmith.com/reference/widgets/audio-recorder): -
+- [Button](https://docs.appsmith.com/reference/widgets/button): -
+- [Button Group](https://docs.appsmith.com/reference/widgets/button-group): Learn how to use the Button Group widget for selecting multiple items from predefined choices.
+- [Buttons](https://docs.appsmith.com/reference/widgets/button-group/buttons): These properties provide options to customize the formatting of buttons.
+- [Calendar](https://docs.appsmith.com/reference/widgets/calendar): This page provides information on using the Calendar widget to show events in a month, week or day view and let users pick a date.
+- [Camera](https://docs.appsmith.com/reference/widgets/camera): -
+- [Card](https://docs.appsmith.com/reference/widgets/card): -
+- [Category Slider](https://docs.appsmith.com/reference/widgets/category-slider): -
+- [Chart](https://docs.appsmith.com/reference/widgets/chart): This page provides information on how to use the Chart widget to visualize and represent data to create admin panels, dashboards, and other data-driven…
+- [Checkbox](https://docs.appsmith.com/reference/widgets/checkbox): This page provides instructions on using the Checkbox widget to allow users to check or clear an item.
+- [Checkbox Group](https://docs.appsmith.com/reference/widgets/checkbox-group): Learn how to use the Checkbox Group widget for selecting multiple items from predefined choices.
+- [clearInterval()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/clear-interval): -
+- [clearStore()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/clear-store): -
+- [Code Scanner](https://docs.appsmith.com/reference/widgets/code-scanner): -
+- [Column](https://docs.appsmith.com/reference/widgets/table/column-settings): You can customize each Table column separately by accessing properties through the gear icon ⚙️ in the Table's properties pane.
+- [Container](https://docs.appsmith.com/reference/widgets/container): -
+- [copyToClipboard()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/copy-to-clipboard): -
+- [Currency Input](https://docs.appsmith.com/reference/widgets/currency-input): This page provides information on using the Currency Input widget to allow users to enter and format currency values.
+- [Custom](https://docs.appsmith.com/reference/widgets/custom): While Appsmith provides an extensive array of built-in widgets for application development, there are instances where your project demands a widget tailored…
+- [Datepicker](https://docs.appsmith.com/reference/widgets/datepicker): -
+- [Divider](https://docs.appsmith.com/reference/widgets/divider): This page provides information on using the Divider widget, which serves the purpose of visually separating or compartmentalizing various sections within…
+- [Document Viewer](https://docs.appsmith.com/reference/widgets/document-viewer): Learn how to display documents using the Document Viewer widget.
+- [download()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/download): -
+- [Edit Table Data Inline](https://docs.appsmith.com/reference/widgets/table/inline-editing): This page shows you how to add and edit rows on Table through inline editing.
+- [Filepicker](https://docs.appsmith.com/reference/widgets/filepicker): This page provides information on using the Filepicker widget, which simplifies file uploading and selection for seamless user experiences.
+- [Form](https://docs.appsmith.com/reference/widgets/form): This page provides information on how to use the Form widget to collect, validate, and submit user input.
+- [Global Functions](https://docs.appsmith.com/reference/appsmith-framework/widget-actions): -
+- [Icon Button](https://docs.appsmith.com/reference/widgets/icon-button): This page provides information on using the Icon button widget, which is useful when you need a compact button.
+- [Iframe](https://docs.appsmith.com/reference/widgets/iframe): This page explains how to use the Iframe widget to embed third-party applications and websites into your Appsmith application.
+- [Image](https://docs.appsmith.com/reference/widgets/image): -
+- [Inline Editing](https://docs.appsmith.com/reference/widgets/table/editable): This page provides information related to all the editable column properties.
+- [Input](https://docs.appsmith.com/reference/widgets/input): Learn how to use the Input widget to gather and validate user input such as text, numbers, emails, and passwords.
+- [JavaScript Settings](https://docs.appsmith.com/reference/js-settings): This page provides information on the settings available for JS Objects and their functions in Appsmith.
+- [JSON Form](https://docs.appsmith.com/reference/widgets/json-form): This page provides information on how to use the JSON form widget, which efficiently generates forms from JSON data, eliminating the need for manual form…
+- [List](https://docs.appsmith.com/reference/widgets/list): -
+- [logoutUser()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/logout-user): -
+- [Map](https://docs.appsmith.com/reference/widgets/maps): This page provides information on using the Map widget (powered by Google Maps API) to display location data and enable users to add markers, search, and…
+- [Map Chart](https://docs.appsmith.com/reference/widgets/map-chart): This page provides information on using the Map Chart widget for data visualizations on maps.
+- [Menu Button](https://docs.appsmith.com/reference/widgets/menu): This page provides information on using the Menu Button, which allows you to create customizable dropdown menus with a range of options for user selection.
+- [Menu Items](https://docs.appsmith.com/reference/widgets/menu/menu-items): These properties provide options to customize the formatting of menu items.
+- [Modal](https://docs.appsmith.com/reference/widgets/modal): This page provides information on using the Modal widget to create a dialog in your app for displaying various types of content, such as alerts,…
+- [Multi TreeSelect](https://docs.appsmith.com/reference/widgets/multi-tree-select): This page provides information on using the Multi TreeSelect, which allows users to select single or multiple options from a tree-style hierarchical…
+- [MultiSelect](https://docs.appsmith.com/reference/widgets/multiselect): -
+- [navigateTo()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/navigate-to): -
+- [Number Slider](https://docs.appsmith.com/reference/widgets/number-slider): -
+- [Phone Input](https://docs.appsmith.com/reference/widgets/phone-input): This page provides information on using the Phone Input, which allows you to capture phone numbers as input from users.
+- [postWindowMessage()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/post-message): Communicate between Appsmith and Iframe widget.
+- [Progress](https://docs.appsmith.com/reference/widgets/progress): Learn how to use the Progress widget to visually track the progress of tasks or processes in your application.
+- [Radio Group](https://docs.appsmith.com/reference/widgets/radio-group): This page provides information on using the Radio Group widget, which allows users to select one option from a predefined set of choices.
+- [Range Slider](https://docs.appsmith.com/reference/widgets/range-slider): -
+- [Rating](https://docs.appsmith.com/reference/widgets/rating): This page provides information on using the Rating widget to perform a quick rating operations.
+- [Re-Captcha](https://docs.appsmith.com/reference/widgets/button/google-recaptcha): -
+- [removeValue()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/remove-value): -
+- [Rich Text Editor](https://docs.appsmith.com/reference/widgets/rich-text-editor): Learn how to use the Rich Text Editor widget for capturing and formatting rich text input.
+- [Select](https://docs.appsmith.com/reference/widgets/select): -
+- [setInterval()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/intervals-time-events): -
+- [setTimeout()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/set-timeout): -
+- [showAlert()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/show-alert): -
+- [Stats Box](https://docs.appsmith.com/reference/widgets/stat-box): Learn how to use the Stats Box widget to display statistical information.
+- [storeValue()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/store-value): -
+- [Switch](https://docs.appsmith.com/reference/widgets/switch): This page provides instructions on using the Switch widget, which allows users to toggle between two states.
+- [Switch Group](https://docs.appsmith.com/reference/widgets/switch-group): Learn how to use the Switch Group widget which allows users to toggle multiple options.
+- [Tab Order](https://docs.appsmith.com/reference/accessibility/tab-order): -
+- [Table](https://docs.appsmith.com/reference/widgets/table): This page provides information on using the Table widget to display data in tabular format, trigger actions based on user interaction, and work with…
+- [Tabs](https://docs.appsmith.com/reference/widgets/tabs): This page explains how the Tabs widget can be used to group related content and enable users to switch between different sets of information within a single…
+- [Text](https://docs.appsmith.com/reference/widgets/text): Learn how to use the Text widget to display static or dynamic textual information
+- [TreeSelect](https://docs.appsmith.com/reference/widgets/tree-select): -
+- [unlistenWindowMessage()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/unlisten-window-message): Communicate between Appsmith and parent application.
+- [Video](https://docs.appsmith.com/reference/widgets/video): This page provides information on using the Video widget, which allows playback of various URLs, including file paths, YouTube, Facebook, Twitch,…
+- [Widgets](https://docs.appsmith.com/reference/widgets): Appsmith offers a powerful set of widgets to help you build dynamic and functional app layouts.
+- [windowMessageListener()](https://docs.appsmith.com/reference/appsmith-framework/widget-actions/window-message-listener): Communicate between Appsmith and parent application.
+
+## workflows
+
+- [Create Approval Workflow](https://docs.appsmith.com/workflows/how-to-guides/create-approval-workflow): This page provides detailed steps to set up an approval Webhook workflow on Appsmith.
+- [Create Basic Workflow](https://docs.appsmith.com/workflows/tutorials/create-workflow): Learn how to create and configure a basic workflow in Appsmith, understand key concepts, and apply them to automate tasks such as sending emails.
+- [Debug Workflows](https://docs.appsmith.com/workflows/how-to-guides/debug-workflow): This page provides detailed steps to debug workflows effectively using test values and logs.
+- [How-to Guides](https://docs.appsmith.com/workflows/how-to-guides): This page provides how-to guides for building and configuring workflows with Appsmith, categorized into integration, automation, debugging, and setup.
+- [Native workflow engine](https://docs.appsmith.com/workflows/how-to-guides/native-workflow-engine): Starting in Appsmith v2.3, workflows can run on Appsmith's native engine. New runs use the native engine. Runs that already started on Temporal finish there.
+- [Overview](https://docs.appsmith.com/workflows): This page provides an overview of the workflows feature in Appsmith, detailing its key components and functionality.
+- [Pass Parameters to Workflows](https://docs.appsmith.com/workflows/reference/pass-parameters-to-workflows): This page provides comprehensive information on passing parameters to workflows in Appsmith.
+- [Run History](https://docs.appsmith.com/workflows/reference/run-history): This page provides comprehensive information on reading and understanding the execution of each workflow run.
+- [Set Up Automatic Processing](https://docs.appsmith.com/workflows/how-to-guides/set-up-automatic-processing): This page provides detailed steps to set up an automatic processing using Appsmith workflows.
+- [Trigger Workflow with Appsmith App](https://docs.appsmith.com/workflows/how-to-guides/trigger-workflow-from-appsmith-app): This page provides detailed steps to integrate and trigger a workflow from an Appsmith app.
+- [Workflow Functions](https://docs.appsmith.com/workflows/reference/workflow-functions): This page provides detailed information on workflow functions available in Appsmith.
+- [Workflow Queries](https://docs.appsmith.com/workflows/reference/workflow-queries): This page provides detailed information on workflow queries available in Appsmith.
+- [Workflow Triggers](https://docs.appsmith.com/workflows/reference/workflow-triggers): This page provides detailed information on workflow triggers available in Appsmith.
+
+## write-code
+
+- [Best Practices](https://docs.appsmith.com/write-code/best-practices): Best practices for Writing Functions using JavaScript
+- [Chain Functions and Promises](https://docs.appsmith.com/write-code/how-to-guides/chain-functions-and-promises): The Appsmith GUI is limited to a single onSuccess or onError callback, while the underlying framework has no limitation.
+- [Data Transformation](https://docs.appsmith.com/write-code/reference/transform-data): This page provides information on how to transform data using JavaScript, which allows you to manipulate, format, and display data in your applications.
+- [Display Data from Functions](https://docs.appsmith.com/write-code/how-to-guides/display-data-from-functions): Functions in a JS Object can be Synchronous or Asynchronous.
+- [Fetch API](https://docs.appsmith.com/write-code/reference/Fetch-API): The Fetch API provides an interface for executing network calls programmatically.
+- [Global Objects](https://docs.appsmith.com/write-code/reference): The Appsmith framework simplifies the creation of dynamic, data-driven applications that respond to user interactions in real-time.
+- [How-to guides](https://docs.appsmith.com/write-code/how-to-guides): This page provides detailed instructions for common tasks in Appsmith, helping you implement specific use cases efficiently.
+- [JavaScript Editor](https://docs.appsmith.com/write-code/reference/JavaScript-Editor): | Features | Description | | -------------------------------------------------- |…
+- [JS Libraries](https://docs.appsmith.com/write-code/reference/Built-in-JS-Libraries): JavaScript libraries simplify common tasks such as data manipulation, date handling, and more.
+- [Overview](https://docs.appsmith.com/write-code/overview): One of the key features of Appsmith is the ability to write custom code to enhance the functionality of your applications.
+- [Reference](https://docs.appsmith.com/write-code/reference/overview): This page provides reference documentation for Appsmith's global objects, functions, JavaScript libraries, Fetch API, and data transformation, enabling…
+- [Run Code On Page Load](https://docs.appsmith.com/write-code/concepts/execute-onpageload): This page shows you how to run queries or JavaScript functions during the initial load of a page using the Run on page load property.
+- [Write Code in Appsmith](https://docs.appsmith.com/write-code/how-to-guides/write-code-in-appsmith): -
+- [Writing Code in Appsmith](https://docs.appsmith.com/write-code/concepts/overview): Welcome to the concepts section of writing code in Appsmith.
+
+<!-- Generated by Paperkraft from this repository's docs. -->
